@@ -37,7 +37,7 @@ In production, Express also serves the built React app, so there is one origin, 
 
 ```bash
 git clone https://github.com/Eenapatisumanth/spendwise.git
-cd spendwise/spendwise
+cd spendwise
 
 # development (two terminals)
 npm run install:all
